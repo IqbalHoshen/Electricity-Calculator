@@ -69,20 +69,11 @@ const Calculator = () => {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-base-100">
-      <fieldset className="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4">
-        <legend className="fieldset-legend">Bill Calculator</legend>
+    <div className="container">
+      <fieldset className="fieldset card-container border-base-300 rounded-box w-xs border p-4">
+        <h3 className="title-style">Bill Calculator</h3>
 
-        <label className="label">Previous Reading NO.</label>
-        <input
-          type="number"
-          className="input"
-          placeholder="Number"
-          value={previous}
-          onChange={(e) => setPrevious(e.target.value)}
-        />
-
-        <label className="label">Present Reading NO.</label>
+        <label className="label text-black ">Present Reading NO.</label>
         <input
           type="number"
           className="input"
@@ -91,12 +82,21 @@ const Calculator = () => {
           onChange={(e) => setPresent(e.target.value)}
         />
 
+        <label className="label text-black">Previous Reading NO.</label>
+        <input
+          type="number"
+          className="input"
+          placeholder="Number"
+          value={previous}
+          onChange={(e) => setPrevious(e.target.value)}
+        />
+
         <button onClick={handleCalculate} className="btn btn-neutral mt-4">
           OK
         </button>
 
         {totalUnits !== null && (
-          <div className="mt-4 text-lg font-semibold space-y-2">
+          <div className="mt-4 text-lg font-semibold space-y-2 text-black">
             <p>Total Units: {totalUnits}</p>
             <p>Units Price: {unitsPrice.toFixed(2)} tk</p>
             <p>Service Fees: {serviceFees} tk</p>

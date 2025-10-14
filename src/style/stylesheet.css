@@ -1,0 +1,17 @@
+.container {
+  min-height: 100vh; /* min-h-screen */
+  display: flex; /* flex */
+  align-items: center; /* items-center */
+  justify-content: center; /* justify-center */
+  background-color: rgb(84, 110, 103);
+}
+.card-container {
+  background: white;
+}
+.title-style {
+  color: #000000; /* text-black */
+  font-size: 2.25rem; /* text-4xl (36px) */
+  line-height: 2.5rem; /* Tailwind's default line-height for 4xl */
+  font-weight: 600; /* font-semibold */
+  text-align: center; /* text-center */
+}
